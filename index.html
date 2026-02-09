@@ -1,0 +1,38 @@
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PIZZA Clicker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<h1>PIZZA Clicker</h1>
+
+
+<div id="piste-naytto">Pisteet: <span id="pisteet">0</span></div>
+
+<div id="pizza">
+<svg viewBox="0 0 200 200" width="200" height="200">
+<circle cx="100" cy="100" r="90" fill="#f7c873" stroke="#c86b1f" stroke-width="6" />
+<circle cx="70" cy="80" r="15" fill="#b83a2c" />
+<circle cx="130" cy="90" r="13" fill="#b83a2c" />
+<circle cx="100" cy="130" r="12" fill="#b83a2c" />
+</svg>
+</div>
+
+<div id="kauppa">
+<h2>Kauppa</h2>
+<button id="osta-voima">
+  Osta klikkausvoima (hinta: <span id="voima-hinta">10</span>)
+</button>
+<br>
+<div>Per klikkaus: <span id="voima-maara">1</span></div>
+<button id="osta-automaatti">Osta automaatti (hinta: <span id="hinta">50</span>)</button>
+<div>Automaattien määrä: <span id="maara">0</span></div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
